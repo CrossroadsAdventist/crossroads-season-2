@@ -52,12 +52,18 @@ so keep the chunk code here in sync with the combined page.
 
 ## Updating it later
 
-To add a future Season 2 episode, drop the new MP3 into the repo folder,
-add its entry to the EPISODES list in `index.html` (episode numbers run
-continuously across seasons: Season 2 starts at 22), commit and push.
-Then rebuild the Season 2 continuous chunk (see the rebuild rule in the
+Season 2 ended at Episode 62 (Hanna, 2026-11-28: Season 3 starts at
+Episode 63, and all episodes after it are Season 3). Do NOT add new
+episodes to this player's EPISODES list — they go in the Season 3 player
+(`crossroads-season-3` repo). This repo stays the single home of the MP3
+files: drop a new Season 3 master here and push it, but add its player
+entry to the Season 3 player with an absolute URL to this repo's Pages
+site. Then rebuild the continuous chunk (see the rebuild rule in the
 `crossroads-continuous` repo README — only the last chunk is rebuilt,
 append-only) and re-run `build_combined.py` for the All-Episodes page.
+Episode numbers run continuously across seasons (Season 1 = 1–21,
+Season 2 = 22–62, Season 3 starts at 63) — never restart numbering
+at 1 for a new season.
 
 ## Other places to listen
 
