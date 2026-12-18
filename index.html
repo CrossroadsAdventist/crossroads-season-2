@@ -129,7 +129,7 @@
       <a href="https://open.spotify.com/show/4kSRaNLoz4u34nFCMUw7KV">Spotify</a>
       &middot; full-quality files are in the
       <a href="https://drive.google.com/drive/folders/1zNoCW9XyDUiQQUxf0HjsmCOz8lzkna_N">Google Drive folder</a>
-      &middot; all 82 episodes on one page:
+      &middot; all 83 episodes on one page:
       <a href="https://crossroadsadventist.github.io/crossroads/">All Episodes</a>.
     </p>
   </section>
@@ -480,7 +480,8 @@ function listTargetFor(ep){
   var s1 = document.getElementById('episodeListS1');
   var s2 = document.getElementById('episodeListS2');
   var s3 = document.getElementById('episodeListS3');
-  if(s1 && s2) return (ep.n <= 21 ? s1 : (s3 && ep.n >= 63 ? s3 : s2));
+  var s4 = document.getElementById('episodeListS4');
+  if(s1 && s2) return (ep.n <= 21 ? s1 : (s4 && ep.n >= 83 ? s4 : (s3 && ep.n >= 63 ? s3 : s2)));
   return document.getElementById('episodeList');
 }
 
